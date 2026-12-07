@@ -1,0 +1,52 @@
+{
+  "description": "Selected fields from the original offline Elden Ring 1.17.1 installation and playtest records. Movement counts cover one pursuit trial.",
+  "waterfowlModeSelection": {
+    "record": "waterfowl-mode-registry-installed.json",
+    "registeredVariable": "WaterfowlUseCombat",
+    "addedRegistryId": 642,
+    "behaviorVariableIndex": 395,
+    "original641EntriesPreserved": true,
+    "playtest": {
+      "confirmedAt": "2026-10-25T02:27:43.343560+08:00",
+      "unlockedHighLeapHoverLongTravel": true,
+      "lockedCloseDiveAndDistantPursuit": true
+    },
+    "configuredTravelDistancesMetres": [
+      24,
+      12,
+      30
+    ]
+  },
+  "waterfowlAerialTracking": {
+    "record": "waterfowl-vector-installed.json",
+    "reportedAt": "2026-10-25T03:38:26.817158+08:00",
+    "telemetry": {
+      "stages": 108740,
+      "marked": 829,
+      "applied": 689,
+      "submitted": 689,
+      "rejected": 3
+    },
+    "verificationLimit": "User-reported successful trial; not exhaustive terrain or long-session validation"
+  },
+  "lightOfMiquella": {
+    "record": "miquella-rain-reconnect-installed.json",
+    "followUpConnection": {
+      "id": 918670003,
+      "field": "HitBulletID",
+      "before": "918670004",
+      "after": "918670020"
+    },
+    "roundtripVerified": true,
+    "unchangedOtherTables": 193,
+    "mainBlastRowsByteEquivalent": true,
+    "playtest": {
+      "confirmedAt": "2026-10-24T21:57:23.1268576+08:00",
+      "aimedRainHits": true,
+      "mainBlastNormal": true,
+      "knockdownNormal": true,
+      "r1Normal": true,
+      "visualPerformanceNormal": true
+    }
+  }
+}
