@@ -1,0 +1,3 @@
+configuration,seconds,checks_passed,checks_total,delegated_modules_used,codex_weighted_index
+codex,889,242,242,0,100.0
+codex_with_deepseek,964,242,242,7,140.6
